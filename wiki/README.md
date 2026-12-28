@@ -193,6 +193,87 @@ GET /groups from ::1
 ctrl + c
 ```
 
-> _更新履歴: 2026/05/22🔄_
+```markdown
+yarn licenses v1.22.22
+├─ Apache-2.0
+│  ├─ @typescript/typescript-win32-x64@7.1.2
+│  │  ├─ URL: https://github.com/microsoft/TypeScript.git
+│  │  ├─ VendorName: Microsoft Corp.
+│  │  └─ VendorUrl: https://www.typescriptlang.org/
+│  ├─ npm-check-updates@23.1.1
+│  │  ├─ URL: git+https://github.com/raineorshine/npm-check-updates.git
+│  │  ├─ VendorName: Tomas Junnonen
+│  │  └─ VendorUrl: https://github.com/raineorshine/npm-check-updates
+│  └─ typescript@7.1.2
+│     ├─ URL: https://github.com/microsoft/TypeScript.git
+│     ├─ VendorName: Microsoft Corp.
+│     └─ VendorUrl: https://www.typescriptlang.org/
+├─ BSD-3-Clause
+│  └─ diff@4.0.4
+│     └─ URL: git://github.com/kpdecker/jsdiff.git
+├─ ISC
+│  └─ make-error@1.3.6
+│     ├─ URL: git://github.com/JsCommunity/make-error.git
+│     ├─ VendorName: Julien Fontanet
+│     └─ VendorUrl: https://github.com/JsCommunity/make-error
+└─ MIT
+   ├─ @cspotcode/source-map-support@0.8.1
+   │  └─ URL: https://github.com/cspotcode/node-source-map-support
+   ├─ @deno/win32-x64@2.9.10
+   │  ├─ URL: git+https://github.com/denoland/deno.git
+   │  ├─ VendorName: David Sherret
+   │  └─ VendorUrl: https://deno.land/
+   ├─ @jridgewell/resolve-uri@3.1.3
+   │  ├─ URL: https://github.com/jridgewell/resolve-uri
+   │  └─ VendorName: Justin Ridgewell
+   ├─ @jridgewell/sourcemap-codec@1.6.0
+   │  ├─ URL: git+https://github.com/jridgewell/sourcemaps.git
+   │  ├─ VendorName: Justin Ridgewell
+   │  └─ VendorUrl: https://github.com/jridgewell/sourcemaps/tree/main/packages/sourcemap-codec
+   ├─ @jridgewell/trace-mapping@0.3.9
+   │  ├─ URL: git+https://github.com/jridgewell/trace-mapping.git
+   │  └─ VendorName: Justin Ridgewell
+   ├─ @tsconfig/node10@1.0.14
+   │  └─ URL: https://github.com/tsconfig/bases.git
+   ├─ @tsconfig/node12@1.0.11
+   │  └─ URL: https://github.com/tsconfig/bases.git
+   ├─ @tsconfig/node14@1.0.3
+   │  └─ URL: https://github.com/tsconfig/bases.git
+   ├─ @tsconfig/node16@1.0.4
+   │  └─ URL: https://github.com/tsconfig/bases.git
+   ├─ @types/node@26.6.12
+   │  ├─ URL: https://github.com/DefinitelyTyped/DefinitelyTyped.git
+   │  └─ VendorUrl: https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/node
+   ├─ acorn-walk@8.3.5
+   │  ├─ URL: https://github.com/acornjs/acorn.git
+   │  └─ VendorUrl: https://github.com/acornjs/acorn
+   ├─ acorn@8.19.2
+   │  ├─ URL: git+https://github.com/acornjs/acorn.git
+   │  └─ VendorUrl: https://github.com/acornjs/acorn
+   ├─ arg@4.1.3
+   │  ├─ URL: https://github.com/zeit/arg.git
+   │  └─ VendorName: Josh Junon
+   ├─ create-require@1.1.1
+   │  └─ URL: https://github.com/nuxt-contrib/create-require.git
+   ├─ deno@2.9.10
+   │  ├─ URL: git+https://github.com/denoland/deno.git
+   │  ├─ VendorName: the Deno authors
+   │  └─ VendorUrl: https://deno.com/
+   ├─ ts-node@10.9.2
+   │  ├─ URL: git://github.com/TypeStrong/ts-node.git
+   │  ├─ VendorName: Blake Embrey
+   │  └─ VendorUrl: https://typestrong.org/ts-node
+   ├─ undici-types@8.9.0
+   │  ├─ URL: git+https://github.com/nodejs/undici.git
+   │  └─ VendorUrl: https://undici.nodejs.org/
+   ├─ v8-compile-cache-lib@3.0.1
+   │  ├─ URL: https://github.com/cspotcode/v8-compile-cache-lib.git
+   │  └─ VendorName: Andrew Bradley
+   └─ yn@3.1.1
+      ├─ URL: https://github.com/sindresorhus/yn.git
+      ├─ VendorName: Sindre Sorhus
+      └─ VendorUrl: sindresorhus.com
+Done in 0.18s.
+```
 
-#### 参考文献: 「サーバサイドJavaScript Node.js入門」 
+> _更新履歴: 2026/12/29 🔄_
