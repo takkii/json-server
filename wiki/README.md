@@ -16,6 +16,15 @@ heats branch json-server takkii json-server dev
 # GitHubから複製します②
 git clone git@github.com:takkii/json-server.git
 
+# package.jsonを更新します。
+cd json-server
+npm install -g npm-check-updates
+ncu -u
+
+# yarnを利用して、依存を解消します。
+yarn install
+yarn upgrade
+
 # 省略可能、jsonフォルダを作り直すときに使ってください。
 mkdir json && touch ./json/types.json && cd json && echo {"password": "cdae648a-7d2f-40c8-bcc8-297335e27f67"} > types.json && cd ..
 
@@ -53,13 +62,27 @@ Allow? [y/n/A] (y = yes, allow; n = no, deny; A = allow all net permissions) > A
 # deno/jnserverを実行します②
 deno --allow-all jnserver 1337 cdae648a-7d2f-40c8-bcc8-297335e27f67
 
-# ts-node/jns.tsを実行します①
+> listening on 1337
+
+# 環境に移動
 cd .. && cd ..
 cd json-server/lib
-ts-node jns.ts
-> ts-node server.ts 1337 cdae648a-7d2f-40c8-bcc8-297335e27f67
 
-listening on 1337
+# ts-node/server.tsを実行します①
+ts-node server.ts 1337 cdae648a-7d2f-40c8-bcc8-297335e27f67
+
+# ts-node/server.tsを実行します②
+deno run --allow-env=. server.ts 1337 cdae648a-7d2f-40c8-bcc8-297335e27f67
+Allow? [y/n/A] (y = yes, allow; n = no, deny; A = allow all net permissions) > A
+> 私はAを選択します
+
+# ts-node/server.tsを実行します③
+deno run --allow-all server.ts 1337 cdae648a-7d2f-40c8-bcc8-297335e27f67
+
+> listening on 1337
+
+# ts-node/jns.tsを実行します①
+ts-node jns.ts
 
 # deno/jns.tsを実行します②
 deno run --allow-env=. jns.ts
@@ -69,7 +92,7 @@ Allow? [y/n/A] (y = yes, allow; n = no, deny; A = allow all net permissions) > A
 # deno/jns.tsを実行します③
 deno run --allow-all jns.ts
 
-listening on 1337
+> listening on 1337
 
 # プロセスを永続化するパッケージをインストールします。
 npm install -g forever
