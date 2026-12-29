@@ -21,6 +21,12 @@ mkdir json && touch ./json/types.json && cd json && echo {"password": "cdae648a-
 
 ※ passwordはuuidです。対象箇所を適宜変更してください。
 
+# binフォルダ内書き込みを許可します。
+cd json-server/bin
+chmod +x *
+chmod +x uuid
+chmod +x jnserver
+
 # パスワード用uuidを生成します。
 cd json-server/bin
 ./uuid
