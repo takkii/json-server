@@ -21,22 +21,22 @@ cd json-server
 npm install -g npm-check-updates
 ncu -u
 
-# yarnを利用して、依存を解消します。
+# yarnを利用して、依存ライブラリを解消します。
 yarn install
 yarn upgrade
 
-# 省略可能、jsonフォルダを作り直すときに使ってください。
+# jsonフォルダを作り直すときに使ってください。
 mkdir json && touch ./json/types.json && cd json && echo {"password": "cdae648a-7d2f-40c8-bcc8-297335e27f67"} > types.json && cd ..
 
 ※ passwordはuuidです。対象箇所を適宜変更してください。
 
-# binフォルダ内書き込みを許可します。
+# 実行ファイルに書き込みを許可します。
 cd json-server/bin
 chmod +x *
 chmod +x uuid
 chmod +x jnserver
 
-# パスワード用uuidを生成します。
+# 書き込み許可されたか実行してみます。(uuidを生成します)
 cd json-server/bin
 ./uuid
 Generated UUID: 8c21bdba-603f-4ada-af11-d6cdb25e0d7a
@@ -45,7 +45,7 @@ Generated UUID: 8c21bdba-603f-4ada-af11-d6cdb25e0d7a
 npm install -g ts-node
 npm install -g deno
 
-# 対象フォルダへ移動します。
+# 実行ファイルに移動します。
 cd json-server/bin
 
 # ts-node/jnserverを実行します①
@@ -64,8 +64,7 @@ deno --allow-all jnserver 1337 cdae648a-7d2f-40c8-bcc8-297335e27f67
 
 > listening on 1337
 
-# 環境に移動
-cd .. && cd ..
+# コアに移動します。
 cd json-server/lib
 
 # ts-node/server.tsを実行します①
