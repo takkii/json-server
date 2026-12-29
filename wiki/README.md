@@ -6,7 +6,14 @@
 メッセージは、日本語で書きます。
 
 ```markdown
-# GitHubから複製します。
+# GitHubから複製します①
+git clone git@github.com:takkii/newworld.git
+cd newworld
+bundle install
+heats make json-server takkii json-server
+heats branch json-server takkii json-server dev
+
+# GitHubから複製します②
 git clone git@github.com:takkii/json-server.git
 
 # 省略可能、jsonフォルダを作り直すときに使ってください。
@@ -15,25 +22,32 @@ mkdir json && touch ./json/types.json && cd json && echo {"password": "cdae648a-
 ※ passwordはuuidです。対象箇所を適宜変更してください。
 
 # パスワード用uuidを生成します。
-uuid
+cd json-server/bin
+./uuid
 Generated UUID: 8c21bdba-603f-4ada-af11-d6cdb25e0d7a
 
 # npmパッケージをインストールします。
 npm install -g ts-node
-npm install -g jn-server
+npm install -g deno
 
 # 対象フォルダへ移動します。
 cd json-server/bin
 
-# ts-node/jnserverを実行します。
+# ts-node/jnserverを実行します①
 ts-node --allow-env=. jnserver 1337 cdae648a-7d2f-40c8-bcc8-297335e27f67
 
-# deno/jnserverを実行します。
+# ts-node/jnserverを実行します②
+ts-node --allow-all jnserver 1337 cdae648a-7d2f-40c8-bcc8-297335e27f67
+
+# deno/jnserverを実行します①
 deno --allow-env=. jnserver 1337 cdae648a-7d2f-40c8-bcc8-297335e27f67
 Allow? [y/n/A] (y = yes, allow; n = no, deny; A = allow all net permissions) > A
 > 私はAを選択します
 
-# ts-node/jns.tsを実行します。
+# deno/jnserverを実行します②
+deno --allow-all jnserver 1337 cdae648a-7d2f-40c8-bcc8-297335e27f67
+
+# ts-node/jns.tsを実行します①
 cd .. && cd ..
 cd json-server/lib
 ts-node jns.ts
@@ -41,10 +55,13 @@ ts-node jns.ts
 
 listening on 1337
 
-# deno/jns.tsを実行します。
+# deno/jns.tsを実行します②
 deno run --allow-env=. jns.ts
 Allow? [y/n/A] (y = yes, allow; n = no, deny; A = allow all net permissions) > A
 > 私はAを選択します
+
+# deno/jns.tsを実行します③
+deno run --allow-all jns.ts
 
 listening on 1337
 
